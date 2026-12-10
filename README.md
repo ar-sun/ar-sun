@@ -30,5 +30,4 @@
   </tr>
 </table>
 
-<tt>
 # Hello! My name is **AR SUN**, and I will be your stage manager for this show.
