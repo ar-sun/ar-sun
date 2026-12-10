@@ -8,4 +8,6 @@
 | STATUS: | IN REHEARSAL / ACTIVE RUN |
 | END/GRADUATION DATE: | JUNE 2029 |
 
+| | | |
+| :--- | :--- | :--- | :--- |
 | STAGE MANAGER: | AR SUN | LAST UPDATED: | DEC 2026 |
