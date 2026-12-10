@@ -1,3 +1,4 @@
+![Banner](banner.png)
 <h2 align="center"><tt>ABOUT ME</tt></h2>
 
 <table width="100%">
