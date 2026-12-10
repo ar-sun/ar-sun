@@ -1,8 +1,11 @@
-| **ABOUT ME** |
-| :---: |
+| **ABOUT ME** | <h2 align = "center">
+
 | :--- | :--- |
-| PRODUCTION: || ENGINEERING, APPLIED MATH, & THEATRE |
-| VENUE: || Northwestern University (Evanston, IL) |
-| STAGE MANAGER: || AR SUN |
-| STATUS: || IN REHEARSAL / ACTIVE RUN |
-| LAST UPDATED: || DEC 2026 |
+| PRODUCTION: | ENGINEERING, APPLIED MATH, & LIVE OPERATIONS |
+| VENUE: | Northwestern University (Evanston, IL) |
+| PROGRAM: | B.S. in Applied Mathematics & B.A. in Theatre |
+| STATUS: | IN REHEARSAL / ACTIVE RUN |
+| END/GRADUATION DATE: | JUNE 2029 |
+
+| STAGE MANAGER: | AR SUN |
+| LAST UPDATED: | DEC 2026 |
