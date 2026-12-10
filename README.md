@@ -1,5 +1,5 @@
 ![Banner](banner.png)
-# <h2 align="center"><tt>WELCOME TO MY PORTFOLIO</tt></h2>
+<h1 align="center"><tt>WELCOME TO MY PORTFOLIO</tt></h1>
 <h2 align="center"><tt>ABOUT ME</tt></h2>
 
 <table width="100%">
@@ -31,4 +31,4 @@
   </tr>
 </table>
 
-# Hello! My name is **AR SUN**, and I will be your stage manager for this show.
+<h2 align="center"><tt>A Note from the Director</tt></h2>
