@@ -1,23 +1,30 @@
 <h2 align="center"><tt>ABOUT ME</tt></h2>
 
-```text
-+---------------------------+---------------------------------------------------+
-
-| PRODUCTION:               | ENGINEERING, APPLIED MATH, & LIVE OPERATIONS      |
-+---------------------------+---------------------------------------------------+
-
-| VENUE:                    | Northwestern University (Evanston, IL)            |
-+---------------------------+---------------------------------------------------+
-
-| PROGRAM:                  | B.S. in Applied Mathematics & B.A. in Theatre     |
-+---------------------------+---------------------------------------------------+
-
-| STATUS:                   | IN REHEARSAL / ACTIVE RUN                         |
-+---------------------------+---------------------------------------------------+
-
-| END / GRADUATION DATE:    | JUNE 2029                                         |
-+---------------------------+-----------------------+--------------+------------+
-
-| STAGE MANAGER:            | AR SUN                | LAST UPDATED:| DEC 2026   |
-+---------------------------+-----------------------+--------------+------------+
-```
+<table width="100%">
+  <tr>
+    <td width="28%"><b><tt>PRODUCTION:</tt></b></td>
+    <td colspan="3"><tt>ENGINEERING, APPLIED MATH, &amp; LIVE OPERATIONS</tt></td>
+  </tr>
+  <tr>
+    <td><b><tt>VENUE:</tt></b></td>
+    <td colspan="3"><tt>Northwestern University (Evanston, IL)</tt></td>
+  </tr>
+  <tr>
+    <td><b><tt>PROGRAM:</tt></b></td>
+    <td colspan="3"><tt>B.S. in Applied Mathematics &amp; B.A. in Theatre</tt></td>
+  </tr>
+  <tr>
+    <td><b><tt>STATUS:</tt></b></td>
+    <td colspan="3"><tt>IN REHEARSAL / ACTIVE RUN</tt></td>
+  </tr>
+  <tr>
+    <td><b><tt>END / GRADUATION DATE:</tt></b></td>
+    <td colspan="3"><tt>JUNE 2029</tt></td>
+  </tr>
+  <tr>
+    <td><b><tt>STAGE MANAGER:</tt></b></td>
+    <td><tt>XXX</tt></td>
+    <td width="20%"><b><tt>LAST UPDATED:</tt></b></td>
+    <td><tt>DEC 2026</tt></td>
+  </tr>
+</table>
