@@ -1,3 +1,4 @@
+| :- #ABOUT ME -: |
 ================================================================================
 PRODUCTION:  [YOUR NAME] — ENGINEERING, APPLIED MATH & LIVE OPERATIONS
 VENUE:       Northwestern University (Evanston, IL) // Class of 2029
