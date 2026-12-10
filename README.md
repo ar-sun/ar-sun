@@ -24,8 +24,11 @@
   </tr>
   <tr>
     <td><b><tt>STAGE MANAGER:</tt></b></td>
-    <td><tt>XXX</tt></td>
+    <td><tt> AR SUN </tt></td>
     <td width="20%"><b><tt>LAST UPDATED:</tt></b></td>
     <td><tt>DEC 2026</tt></td>
   </tr>
 </table>
+
+<tt>
+# Hello! My name is **AR SUN**, and I will be your stage manager for this show.
