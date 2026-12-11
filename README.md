@@ -60,7 +60,25 @@
 <tt>  I started thinking about theatre and math together in fall of my junior year of high school for the first set I'd ever designed. I drafted the floorplan and elevations on Desmos because I was was familiar with the math and software from years of classes. In addition, I believed that doing calculations by hand made me more intentional in my work, so all of my set designs junior and senior year came from scribbles in my math notebook and doodles in my sketchbook.
   I knew there were CAD softwares that made it quicker and easier to draft, but I wanted to understand <b><i>how</i></b> they got those numbers first, and <b><i>why</i></b> I was choosing those specific measurements. I worked with my math teacher to understand multivariable calculus and apply the math I was learning to my stairs calculations and Desmos projections. I talked with my technical theatre teacher until I could reason through each creative choice I made, from the paint color to the material to the reason a piece was a at a specific height and a specific width.
   Since then, I've gotten familiar with different CAD softwares and other types of math, but I've never stopped emphasizing the importance of intention. Whether in user-oriented designing or photobashing initial theatre concepts, the choices we make have impacts. The effort it takes means we had to make a decision on whether it was worth it in the first place. The calculations, the iterations, and the revisions means we thought it through. In STEM or in the arts, that's what matters.</tt>
-<h2 align="center"><tt>ACT III: Crew & Shop Capabilities</tt></h2>
+<h2 align="center"><tt>ACT III: Crew &amp; Shop Capabilities</tt></h2>
+<table>
+  <tr>
+    <td><b><tt>CAD &amp; ECAD:</tt></b></td>
+    <td><tt>SolidWorks • OnShape • Altium Designer • AutoCAD • Bambu Studio</tt></td>
+  </tr>
+  <tr>
+    <td><b><tt>COMPUTE &amp; MATH:</tt></b></td>
+    <td><tt>Python • Jupyter Notebook • VS Code • Git • Pulsar</tt></td>
+  </tr>
+  <tr>
+    <td><b><tt>FABRICATION:</tt></b></td>
+    <td><tt>Mill • Lathe • Point Welding • Soldering • Sheet Metal • Laser Cutter • 3D Printing • Machine &amp; Hand Sewing</tt></td>
+  </tr>
+  <tr>
+    <td><b><tt>LANGUAGES:</tt></b></td>
+    <td><tt>English (Native) • French (Fluent, 8 yrs) • Mandarin (Heritage Speaker)</tt></td>
+  </tr>
+</table>
 
 <h2 align="center"><tt>ENCORE: Upcoming Builds & Exploration</tt></h2>
 
