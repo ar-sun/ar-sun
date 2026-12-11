@@ -83,10 +83,10 @@
 <h2 align="center"><tt>ENCORE: Upcoming Builds & Exploration</tt></h2>
 <table>
   <tr><td><b><tt>SC 01:</tt>
-  <td><b><tt><a href="https://github.com/ar-sun/Weighted-Grade-Calculator">Weighted Grade Calculator</a></tt></b></td></td><td><tt>Formatting Python grade calculator for GSheets input</tt></td><td>
-  <tr><td><b><tt>SC 02:</tt></b></td><td><tt>Northwestern Formula LV BMS</tt></td><td><tt>Drafting LV BMS in Altium, ordering and soldering parts together, attaching to car</tt></td></tr>
-  <tr><td><b><tt>SC 03:</tt></b></td><td><tt>Northwestern Baja</tt></td><td><tt>Drafting of wheel-to-chassis fixturing in Solidworks, working with suspension & chassis team for welding in late-January</tt></td></tr>
-  <tr><td><b><tt>SC 04:</tt></b></td><td><tt>Northwestern Dolphin Show</tt></td><td><tt>Arranging all communications between the Dolphin Show and Northwestern Wirtz Center, sourcing all rentals from Wirtz</tt></td><td></tr>
+  <td><b><tt><a href="https://github.com/ar-sun/Weighted-Grade-Calculator">Weighted Grade Calculator</a></tt></b></td></td><td><tt>Formatting Python grade calculator for GSheets input</tt></td></tr>
+  <tr><td><b><tt>SC 02:</tt></b></td><td><tt>Northwestern Formula LV BMS</tt></td><td><tt>Drafting LV BMS in Altium, ordering and soldering parts together, integrating onto car</tt></td></tr>
+  <tr><td><b><tt>SC 03:</tt></b></td><td><tt>Northwestern Baja</tt></td><td><tt>Drafting of wheel-to-chassis fixturing in SolidWorks, working with suspension & chassis team for late-January fabrication</tt></td></tr>
+  <tr><td><b><tt>SC 04:</tt></b></td><td><tt>Northwestern Dolphin Show</tt></td><td><tt>Arranging all communications between the Dolphin Show and Northwestern Wirtz Center, coordinating all costume rentals from Wirtz</tt></td></tr>
 </table>
 <h2 align="center"><tt>POST-SHOW: Off the Clock Interests</tt></h2>
 
