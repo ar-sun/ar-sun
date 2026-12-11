@@ -37,6 +37,9 @@
 <h2 align="center"><tt>ACT I: Current Productions</tt></h2>
 <table width="100%">
   <tr>
+    <th colspan="4" align="center"><h3><tt>ACT I: Current Productions</tt></h3></th>
+  </tr>
+  <tr>
     <td><b><tt>CUE 01:</tt></b></td>
     <td><tt>Northwestern Institute of Complex Systems (NICO)</tt></td>
     <td><tt>Undergraduate Research Assistant</tt></td>
