@@ -34,11 +34,8 @@
 <h2 align="center"><tt>A Note Before the Show</tt></h2>
 <tt>  Why does putting on a show and prototyping a new idea require the same skills? How do we mathematically quantify what books describe about real life? What's the difference between the artistic and the scientific inquiry processes?
   These are all questions I'm trying to answer as I bounce between designing and managing shows, analyzing data in social systems, and prototyping car parts. Hello, I'm AR SUN, and I believe that at the root of all scientific innovation and artistic creation is a curiosity and love for the world.<tt>
-<h2 align="center"><tt>ACT I: Current Productions</tt></h2>
+<h2 align="center"><tt>ACT I: Current Productions</tt><h2>
 <table width="100%">
-  <tr>
-    <th colspan="4" align="center"><h3><tt>ACT I: Current Productions</tt></h3></th>
-  </tr>
   <tr>
     <td><b><tt>CUE 01:</tt></b></td>
     <td><tt>Northwestern Institute of Complex Systems (NICO)</tt></td>
