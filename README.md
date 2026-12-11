@@ -89,5 +89,19 @@
   <tr><td><b><tt>SC 04:</tt></b></td><td><tt>Northwestern Dolphin Show</tt></td><td><tt>Arranging all communications between the Dolphin Show and Northwestern Wirtz Center, coordinating all costume rentals from Wirtz.</tt></td></tr>
 </table>
 <h2 align="center"><tt>POST-SHOW: Off the Clock Interests</tt></h2>
+<table>
+  <tr>
+    <td><b><tt>OFF-CLOCK CRAFT:</tt></b></td>
+    <td><tt>Sewing, crocheting, sketching, fiddling with Desmos, collecting fountain pens, finding theatre discounts around Chicagoland, &amp; CADing and 3D printing trinkets</tt></td>
+  </tr>
+  <tr>
+    <td><b><tt>CURIOSITIES:</tt></b></td>
+    <td><tt>Live theatre, automotive design, CAD software, &amp; social systems research</tt></td>
+  </tr>
+  <tr>
+    <td><b><tt>CURTAIN CALL:</tt></b></td>
+    <td><tt>Thanks for stopping by the booth — feel free to explore the repositories above.</tt></td>
+  </tr>
+</table>
 
 
