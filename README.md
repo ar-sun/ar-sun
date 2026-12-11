@@ -57,9 +57,9 @@
   </tr>
 </table>
 <h2 align="center"><tt>INTERMISSION: Beyond the Booth</tt></h2>
-<tt>  I started thinking about theatre and math together in fall of my junior year of high school for the first set I'd ever designed. I drafted the floorplan and elevations on Desmos because I was was familiar with the math and software from years of classes. In addition, I believed that doing calculations by hand made me more intentional in my work, so all of my set designs junior and senior year came from scribbles in my math notebook and doodles in my sketchbook.
-  I knew there were CAD softwares that made it quicker and easier to draft, but I wanted to understand <b><i>how</i></b> they got those numbers first, and <b><i>why</i></b> I was choosing those specific measurements. I worked with my math teacher to understand multivariable calculus and apply the math I was learning to my stairs calculations and Desmos projections. I talked with my technical theatre teacher until I could reason through each creative choice I made, from the paint color to the material to the reason a piece was a at a specific height and a specific width.
-  Since then, I've gotten familiar with different CAD softwares and other types of math, but I've never stopped emphasizing the importance of intention. Whether in user-oriented designing or photobashing initial theatre concepts, the choices we make have impacts. The effort it takes means we had to make a decision on whether it was worth it in the first place. The calculations, the iterations, and the revisions means we thought it through. In STEM or in the arts, that's what matters.</tt>
+<tt>  I started thinking about theatre and math together in fall of my junior year of high school for the first set I'd ever designed. I drafted the floorplan and elevations on Desmos because I was familiar with the math and software from years of classes. In addition, I believed that doing calculations by hand made me more intentional in my work, so all of my set designs junior and senior year came from scribbles in my math notebook and doodles in my sketchbook.
+  I knew there were CAD tools that made it quicker and easier to draft, but I wanted to understand <b><i>how</i></b> they got those numbers first, and <b><i>why</i></b> I was choosing those specific measurements. I worked with my math teacher to understand multivariable calculus and apply the math I was learning to my stairs calculations and Desmos projections. I talked with my technical theatre teacher until I could reason through each creative choice I made, from the paint color to the material to the reason a piece was at a specific height and a specific width.
+  Since then, I've gotten familiar with different CAD softwares and other types of math, but I've never stopped emphasizing the importance of intention. Whether in user-oriented designing or photobashing initial theatre concepts, the choices we make have impacts. The effort it takes means we had to make a decision on whether it was worth it in the first place. The calculations, the iterations, and the revisions mean we thought it through. In STEM or in the arts, that's what matters.</tt>
 <h2 align="center"><tt>ACT III: Crew &amp; Shop Capabilities</tt></h2>
 <table>
   <tr>
@@ -80,7 +80,7 @@
   </tr>
 </table>
 
-<h2 align="center"><tt>ENCORE: Upcoming Builds & Exploration</tt></h2>
+<h2 align="center"><tt>ENCORE: Upcoming Builds &amp; Exploration</tt></h2>
 <table>
   <tr><td><b><tt>SC 01:</tt>
   <td><b><tt><a href="https://github.com/ar-sun/Weighted-Grade-Calculator">Weighted Grade Calculator</a></tt></b></td></td><td><tt>Automating Google Sheets data ingestion, testing edge-cases for input validation, and building a "What-If" target grade solver.</tt></td></tr>
@@ -91,7 +91,7 @@
 <h2 align="center"><tt>POST-SHOW: Off the Clock Interests</tt></h2>
 <table>
   <tr>
-    <td><b><tt>OFF-CLOCK CRAFT:</tt></b></td>
+    <td><b><tt>HOBBIES & CRAFTS:</tt></b></td>
     <td><tt>Sewing, crocheting, sketching, fiddling with Desmos, collecting fountain pens, finding theatre discounts around Chicagoland, &amp; CADing and 3D printing trinkets</tt></td>
   </tr>
   <tr>
