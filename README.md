@@ -25,14 +25,17 @@
   </tr>
   <tr>
     <td><b><tt>STAGE MANAGER:</tt></b></td>
-    <td><tt> AR SUN </tt></td>
+    <td><tt>AR SUN</tt></td>
     <td width="20%"><b><tt>LAST UPDATED:</tt></b></td>
     <td><tt>DEC 2026</tt></td>
   </tr>
 </table>
 
 <h2 align="center"><tt>A Note Before the Show</tt></h2>
-
+<tt>
+  Why does putting on a show and prototyping a new idea require the same skills? How do we mathematically quantify what books describe about real life? What's the difference between the artistic and the scientific inquiry processes?
+  These are all questions I'm trying to answer as I bounce between designing and managing shows, analyzing data in social systems, and prototyping car parts. Hello, I'm AR SUN, and I believe that at the root of all scientific innovation and artistic creation is a curiosity and love for the world.
+<tt>
 <h2 align="center"><tt>ACT I: Current Productions</tt></h2>
 
 <h2 align="center"><tt>ACT II: Featured Builds</tt></h2>
@@ -43,5 +46,6 @@
 
 <h2 align="center"><tt>ENCORE: Upcoming Builds & Exploration</tt></h2>
 
+<h2 align="center"><tt>POST-SHOW: Off the Clock Interests</tt></h2>
 
 
