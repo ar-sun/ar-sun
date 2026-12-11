@@ -35,32 +35,12 @@
 <tt>  Why does putting on a show and prototyping a new idea require the same skills? How do we mathematically quantify what books describe about real life? What's the difference between the artistic and the scientific inquiry processes?
   These are all questions I'm trying to answer as I bounce between designing and managing shows, analyzing data in social systems, and prototyping car parts. Hello, I'm AR SUN, and I believe that at the root of all scientific innovation and artistic creation is a curiosity and love for the world.<tt>
 <h2 align="center"><tt>ACT I: Current Productions</tt><h2>
-<table width="100%">
-  <tr>
-    <td><b><tt>CUE 01:</tt></b></td>
-    <td><tt>Northwestern Institute of Complex Systems (NICO)</tt></td>
-    <td><tt>Undergraduate Research Assistant</tt></td>
-    <td><tt>Oct 2026 - Present</tt></td>
-  </tr>
-  <tr>
-    <td><b><tt>CUE 02:</tt></b></td>
-    <td><tt>Northwestern Formula</tt></td>
-    <td><tt>Low Voltage Battery Management System Team</tt></td>
-    <td><tt>Oct 2026 - Present</tt></td>
-  </tr>
-  <tr>
-    <td><b><tt>CUE 03:</tt></b></td>
-    <td><tt>Northwestern Baja</tt></td>
-    <td><tt>Suspension Team</tt></td>
-    <td><tt>Oct 2026 - Present</tt></td>
-  </tr>
-  <tr>
-    <td><b><tt>CUE 04:</tt></b></td>
-    <td><tt>Northwestern Dolphin Show</tt></td>
-    <td><tt>Costume Coordinator</tt></td>
-    <td><tt>Nov 2026 - Present</tt></td>
-  </tr>
-</table>
+| | | | |
+| :--- | :--- | :--- | :--- |
+| **<tt>CUE 01:</tt>** | <tt>Northwestern Institute of Complex Systems (NICO)</tt> | <tt>Undergraduate Research Assistant</tt> | <tt>Oct 2026 - Present</tt> |
+| **<tt>CUE 02:</tt>** | <tt>Northwestern Formula</tt> | <tt>Low Voltage Battery Management System Team</tt> | <tt>Oct 2026 - Present</tt> |
+| **<tt>CUE 03:</tt>** | <tt>Northwestern Baja</tt> | <tt>Suspension Team</tt> | <tt>Oct 2026 - Present</tt> |
+| **<tt>CUE 04:</tt>** | <tt>Northwestern Dolphin Show</tt> | <tt>Costume Coordinator</tt> | <tt>Nov 2026 - Present</tt> |
 
 <h2 align="center"><tt>ACT II: Featured Builds</tt></h2>
 
