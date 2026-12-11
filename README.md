@@ -33,7 +33,7 @@
 
 <h2 align="center"><tt>A Note Before the Show</tt></h2>
 <tt>  Why does putting on a show and prototyping a new idea require the same skills? How do we mathematically quantify what books describe about real life? What's the difference between the artistic and the scientific inquiry processes?
-  These are all questions I'm trying to answer as I bounce between designing and managing shows, analyzing data in social systems, and prototyping car parts. Hello, I'm AR SUN, and I believe that at the root of all scientific innovation and artistic creation is a curiosity and love for the world.</tt>tt>
+  These are all questions I'm trying to answer as I bounce between designing and managing shows, analyzing data in social systems, and prototyping car parts. Hello, I'm AR SUN, and I believe that at the root of all scientific innovation and artistic creation is a curiosity and love for the world.</tt>
 <h2 align="center"><tt>ACT I: Current Productions</tt></h2>
 <table>
   <tr><td><b><tt>CUE 01:</tt></b></td><td><tt>Northwestern Institute of Complex Systems (NICO)</tt></td><td><tt>Undergraduate Research Assistant</tt></td><td><tt>Oct 2026 - Present</tt></td></tr>
@@ -56,10 +56,10 @@
     <td><tt>Built a Python CLI tool with multi-assignment section averaging, 0–100 score validation, duplicate section guards &amp; automatic weight normalization.</tt></td>
   </tr>
 </table>
-
-
 <h2 align="center"><tt>INTERMISSION: Beyond the Booth</tt></h2>
-
+<tt>  I started thinking about theatre and math together in fall of my junior year of high school for the first set I'd ever designed. I drafted the floorplan and elevations on Desmos because I was was familiar with the math and software from years of classes. In addition, I believed that doing calculations by hand made me more intentional in my work, so all of my set designs junior and senior year came from scribbles in my math notebook and doodles in my sketchbook.
+  I knew there were CAD softwares that made it quicker and easier to draft, but I wanted to understand **how** they got those numbers first, and **why** I was choosing those specific measurements. I worked with my math teacher to understand multivariable calculus and apply the math I was learning to my stairs calculations and Desmos projections. I talked with my technical theatre teacher until I could reason through each creative choice I made, from the paint color to the material to the reason a piece was a at a specific height and a specific width.
+  Since then, I've gotten familiar with different CAD softwares and other types of math, but I've never stopped emphasizing the importance of intention. Whether in user-oriented designing or photobashing initial theatre concepts, the choices we make have impacts. The effort it takes means we had to make a decision on whether it was worth it in the first place. The calculations, the iterations, and the revisions means we thought it through. In STEM or in the arts, that's what matters.</tt>
 <h2 align="center"><tt>ACT III: Crew & Shop Capabilities</tt></h2>
 
 <h2 align="center"><tt>ENCORE: Upcoming Builds & Exploration</tt></h2>
