@@ -31,4 +31,17 @@
   </tr>
 </table>
 
-<h2 align="center"><tt>A Note from the Director</tt></h2>
+<h2 align="center"><tt>A Note Before the Show</tt></h2>
+
+<h2 align="center"><tt>ACT I: Current Productions</tt></h2>
+
+<h2 align="center"><tt>ACT II: Featured Builds</tt></h2>
+
+<h2 align="center"><tt>INTERMISSION: Beyond the Booth</tt></h2>
+
+<h2 align="center"><tt>ACT III: Crew & Shop Capabilities</tt></h2>
+
+<h2 align="center"><tt>ENCORE: Upcoming Builds & Exploration</tt></h2>
+
+
+
