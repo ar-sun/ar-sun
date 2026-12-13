@@ -84,6 +84,7 @@
 <table>
   <tr><td><b><tt>SC 01:</tt>
   <td><b><tt><a href="https://github.com/ar-sun/Weighted-Grade-Calculator">Weighted Grade Calculator</a></tt></b></td></td><td><tt>Automating Google Sheets data ingestion, testing edge-cases for input validation, and building a "What-If" target grade solver.</tt></td></tr>
+  <td><b><tt><a href="https://github.com/ar-sun/Subscription-Analyst-Work-in-Progress-">Subscription Analyst (WIP)</a></tt></b></td></td><td><tt>Building an object-oriented inbox simulation engine to evaluate newsletter read rates, daily reading capacity, and whether to cancel or add subscriptions.</tt></td></tr>
   <tr><td><b><tt>SC 02:</tt></b></td><td><tt>Northwestern Formula LV BMS</tt></td><td><tt>Drafting LV BMS in Altium, ordering and soldering parts together for late-January fabrication.</tt></td></tr>
   <tr><td><b><tt>SC 03:</tt></b></td><td><tt>Northwestern Baja</tt></td><td><tt>Drafting of wheel-to-chassis fixturing in SolidWorks, working with suspension & chassis team for late-January fabrication.</tt></td></tr>
   <tr><td><b><tt>SC 04:</tt></b></td><td><tt>Northwestern Dolphin Show</tt></td><td><tt>Arranging all communications between the Dolphin Show and Northwestern Wirtz Center, coordinating all costume rentals from Wirtz.</tt></td></tr>
