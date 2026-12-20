@@ -43,14 +43,20 @@
 </table>
 <h2 align="center"><tt>ACT II: Featured Builds</tt></h2>
 <table>
-  <tr>
+   <tr>
     <td><b><tt>PROP 01:</tt></b></td>
+    <td><b><tt><a href="https://github.com/ar-sun/Costume-Rentals-Tracker">Costume Rentals Tracker</a></tt></b></td>
+    <td><tt>Developer</tt></td>
+    <td><tt>Built an object-oriented Python inventory and logistics engine for live theatrical productions with collision-free tag generation, storage capacity guardrails, and round-trip CSV ingestion/export.</tt></td>
+  </tr>
+  <tr>
+    <td><b><tt>PROP 02:</tt></b></td>
     <td><b><tt><a href="https://github.com/ar-sun/Wheelchair-Footrest-Attachment">MotionGuard</a></tt></b></td>
     <td><tt>Project Manager &amp; Design Engineer</tt></td>
     <td><tt>Designed &amp; fabricated a custom heat-bent acrylic and sewn Velcro wheelchair footrest attachment in OnShape with NSSRA to improve postural stability.</tt></td>
   </tr>
   <tr>
-    <td><b><tt>PROP 02:</tt></b></td>
+    <td><b><tt>PROP 03:</tt></b></td>
     <td><b><tt><a href="https://github.com/ar-sun/Weighted-Grade-Calculator">Weighted Grade Calculator</a></tt></b></td>
     <td><tt>Developer</tt></td>
     <td><tt>Built a Python CLI tool with multi-assignment section averaging, 0–100 score validation, duplicate section guards &amp; automatic weight normalization.</tt></td>
@@ -82,15 +88,11 @@
 
 <h2 align="center"><tt>ENCORE: Upcoming Builds &amp; Exploration</tt></h2>
 <table>
-  <tr><td><b><tt>SC 01:</tt>
-  <td><b><tt><a href="https://github.com/ar-sun/Weighted-Grade-Calculator">Weighted Grade Calculator</a></tt></b></td></td><td><tt>Automating Google Sheets data ingestion, testing edge-cases for input validation, and building a "What-If" target grade solver.</tt></td></tr>
-   <tr><td><b><tt>SC 02:</tt>
-  <td><b><tt><a href="https://github.com/ar-sun/Subscription-Analyst-Work-in-Progress-">Subscription Analyst (WIP)</a></tt></b></td></td><td><tt>Building an object-oriented inbox simulation engine to evaluate newsletter read rates, daily reading capacity, and whether to cancel or add subscriptions.</tt></td></tr>
-  <tr><td><b><tt>SC 03:</tt>
-  <td><b><tt><a href="https://github.com/ar-sun/Costume-Rentals-Tracker-Work-In-Progress-">Costume Rentals Tracker (WIP)</a></tt></b></td></td><td><tt>Building an object-oriented costume rental tracker to evaluate storage capacity, item inventory, and fitting/alteration status.</tt></td></tr>
-  <tr><td><b><tt>SC 04:</tt></b></td><td><tt>Northwestern Formula LV BMS</tt></td><td><tt>Drafting LV BMS in Altium, ordering and soldering parts together for late-January fabrication.</tt></td></tr>
-  <tr><td><b><tt>SC 05:</tt></b></td><td><tt>Northwestern Baja</tt></td><td><tt>Drafting of wheel-to-chassis fixturing in SolidWorks, working with suspension & chassis team for late-January fabrication.</tt></td></tr>
-  <tr><td><b><tt>SC 06:</tt></b></td><td><tt>Northwestern Dolphin Show</tt></td><td><tt>Arranging all communications between the Dolphin Show and Northwestern Wirtz Center, coordinating all costume rentals from Wirtz.</tt></td></tr>
+   <tr><td><b><tt>SC 01:</tt></td>
+  <td><b><tt><a href="https://github.com/ar-sun/Subscription-Analyst-Work-in-Progress-">Subscription Analyst (WIP)</a></tt></b></td><td><tt>Building an object-oriented inbox simulation engine to evaluate newsletter read rates, daily reading capacity, and whether to cancel or add subscriptions.</tt></td></tr>
+  <tr><td><b><tt>SC 02:</tt></b></td><td><tt>Northwestern Formula LV BMS</tt></td><td><tt>Drafting LV BMS in Altium, ordering and soldering parts together for late-January fabrication.</tt></td></tr>
+  <tr><td><b><tt>SC 03:</tt></b></td><td><tt>Northwestern Baja</tt></td><td><tt>Drafting of wheel-to-chassis fixturing in SolidWorks, working with suspension &amp; chassis team for late-January fabrication.</tt></td></tr>
+  <tr><td><b><tt>SC 04:</tt></b></td><td><tt>Northwestern Dolphin Show</tt></td><td><tt>Arranging all communications between the Dolphin Show and Northwestern Wirtz Center, coordinating all costume rentals from Wirtz.</tt></td></tr>
 </table>
 <h2 align="center"><tt>POST-SHOW: Off the Clock Interests</tt></h2>
 <table>
